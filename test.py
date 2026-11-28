@@ -138,7 +138,7 @@ def run_multiple_trials(num_trials=1000):
     avg_time = sum(total_times) / num_trials
     skipped_rate = (total_skipped / (num_trials*5)) * 100
     reviewed_rate = (total_reviewed / (num_trials*5)) * 100
-    struggle_rate = (total_struggled / (num_trials) * 100
+    struggle_rate = (total_struggled / (num_trials*5)) * 100
     
 
     # Output results
